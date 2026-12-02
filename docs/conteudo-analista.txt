@@ -1,9 +1,62 @@
 CONTEÚDO DAS VAGAS DE ANALISTA — JobRadar
-Gerado em 01/12/2026 às 11:55 (Brasília). 31 vaga(s) com anúncio capturado, de 31 vagas Analista no radar. Mais recentes primeiro.
+Gerado em 02/12/2026 às 10:13 (Brasília). 32 vaga(s) com anúncio capturado, de 32 vagas Analista no radar. Mais recentes primeiro.
 Cada vaga traz o texto do anúncio como a fonte publicou (descrição, requisitos, diferenciais, benefícios).
 
 
-===== VAGA 1 de 31 =====
+===== VAGA 1 de 32 =====
+Título: Business Analyst (FP&A) - Remote Work | REF#310927
+Empresa: BairesDev
+Local: Brazil
+Fonte: LinkedIn · publicada 2026-11-17 · achada 02/12 10:09
+Link: https://br.linkedin.com/jobs/view/business-analyst-fp-a-remote-work-ref%23310927-at-bairesdev-4491716241
+--- Anúncio ---
+At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+
+Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
+
+When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success.
+
+Business Analyst (FP&A) at BairesDev
+
+Step into the role of Business Analyst and bring financial clarity to planning and reporting. You will translate finance needs into processes and systems that work.
+
+What You'll Do
+
+Gather requirements from finance teams for budgeting, forecasting, and reporting.
+Document financial processes and identify opportunities to streamline them.
+Define metrics and reporting structures that support informed decisions.
+Analyze variances and trends and explain the drivers to business leaders.
+Work with technical teams to implement tools that automate planning and reporting.
+Validate outputs to ensure accuracy, consistency, and auditability.
+
+What We Are Looking For
+
+4+ years of experience as a Business Analyst in finance or business operations.
+Proven expertise in Financial Planning and Analysis (FP&A), including budgeting and forecasting.
+Solid knowledge of Business Process Mapping and documentation.
+Strong quantitative, communication, and stakeholder management skills.
+Advanced proficiency in English.
+
+How we do make your work (and your life) easier:
+
+100% remote work (from anywhere).
+Excellent compensation in USD or your local currency if preferred
+Hardware and software setup for you to work from home.
+Flexible hours: create your own schedule.
+Paid parental leaves, vacations, and national holidays.
+Innovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.
+Supportive environment with mentorship, promotions, skill development, and diverse growth opportunities.
+
+Join a global team where your unique talents can truly thrive and make a significant impact!
+
+Apply now!
+
+Seniority level: Entry level
+Employment type: Full-time
+Industries: IT Services and IT Consulting
+
+
+===== VAGA 2 de 32 =====
 Título: Analista de Sales Ops Pleno
 Empresa: Selbetti Tecnologia
 Local: Joinville, Santa Catarina, Brazil
@@ -64,7 +117,7 @@ Employment type: Full-time
 Industries: Retail
 
 
-===== VAGA 2 de 31 =====
+===== VAGA 3 de 32 =====
 Título: Gerente Administrativo / Financeiro
 Empresa: Omnia Key consultoria
 Local: Joinville
@@ -92,7 +145,7 @@ Desejável experiência nos segmentos de logística e/ou transporte;
 Perfil com visão sistêmica, atitude de dono, capacidade de negociação e foco em melhoria contínua.
 
 
-===== VAGA 3 de 31 =====
+===== VAGA 4 de 32 =====
 Título: Gerente Financeiro
 Empresa: AMBIENTAL
 Local: Joinville
@@ -124,7 +177,7 @@ Experiência: 5 anos na carreira e 3 anos em cargos de gestão.
 Conhecimentos específicos : Ferramentas de IA. Análise de dados. Técnicas de avaliação de empresas e viabilidade econômica e financeira de projetos. Conhecimento do Mercado de capitais e financeiro. Habilidade em análises financeiras e de riscos. Matemática financeira. Governança corporativa (Compliance). Técnicas de negociação e Gestão de pessoas.
 
 
-===== VAGA 4 de 31 =====
+===== VAGA 5 de 32 =====
 Título: Gerente Operacional
 Empresa: EMBRASP - Segurança Patrimonial
 Local: Joinville, Santa Catarina, Brazil
@@ -180,7 +233,7 @@ Employment type: Full-time
 Industries: Security and Investigations
 
 
-===== VAGA 5 de 31 =====
+===== VAGA 6 de 32 =====
 Título: Sales Operations Analyst - Remote Work | REF#310726
 Empresa: BairesDev
 Local: Brazil
@@ -231,7 +284,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 6 de 31 =====
+===== VAGA 7 de 32 =====
 Título: Analista Administrativo Pleno
 Empresa: Supers
 Local: Joinville, Santa Catarina, Brazil
@@ -276,7 +329,7 @@ Employment type: Full-time
 Industries: Marketing Services
 
 
-===== VAGA 7 de 31 =====
+===== VAGA 8 de 32 =====
 Título: Coordenador Financeiro | Contas a Receber
 Empresa: Tupy
 Local: Joinville - SC (Presencial)
@@ -403,7 +456,7 @@ Venha fazer parte da Tupy!
 ﻿A TUPY não cobra nenhum valor em nenhuma etapa do processo seletivo. Em caso de dúvidas ou informações adicionais, consulte sempre nossos canais oficiais.
 
 
-===== VAGA 8 de 31 =====
+===== VAGA 9 de 32 =====
 Título: Coordenador(a) de Operações
 Empresa: Empresa Confidencial
 Local: Joinville, Santa Catarina, Brazil
@@ -432,7 +485,7 @@ Employment type: Full-time
 Industries: Industrial Machinery Manufacturing and Operations Consulting
 
 
-===== VAGA 9 de 31 =====
+===== VAGA 10 de 32 =====
 Título: RB00216 Analista Administrativo Financeiro (Pleno/Sênior)
 Empresa: Confidencial
 Local: Joinville
@@ -459,7 +512,7 @@ Conhecimento em conferência de documentos fiscais e financeiros;
 Vivência com interface entre financeiro, contabilidade, departamento pessoal, compras e almoxarifado.
 
 
-===== VAGA 10 de 31 =====
+===== VAGA 11 de 32 =====
 Título: Gerente Operacional e Comercial
 Empresa: Clínica de cirurgia plástica
 Local: Joinville
@@ -487,7 +540,7 @@ Conhecimento em ferramentas de CRM, sistemas de gestão e indicadores.
 Experiência na implantação e melhoria de processos.
 
 
-===== VAGA 11 de 31 =====
+===== VAGA 12 de 32 =====
 Título: Analista Administrativo Financeiro
 Empresa: GENTER
 Local: Joinville
@@ -529,7 +582,7 @@ Segunda a quinta-feira: das 7h30 às 11h30 e das 12h30 às 17h30;
 Sexta-feira: das 7h30 às 11h30 e das 12h30 às 16h30.
 
 
-===== VAGA 12 de 31 =====
+===== VAGA 13 de 32 =====
 Título: Pessoa Especialista de FP&A (Remoto) - 8126
 Empresa: Softplan
 Local: Não informado (Remoto)
@@ -619,7 +672,7 @@ Peru: unificamos processos judiciais com o sistema SAJ Courts, ampliando o acess
 Argentina: modernizamos a Justiça do Trabalho de Buenos Aires (PJCABA), levando mais agilidade e transparência a trabalhadores e empresas.
 
 
-===== VAGA 13 de 31 =====
+===== VAGA 14 de 32 =====
 Título: Coordenador(a) de RH I Generalista I Remoto
 Empresa: Cuattro
 Local: Não informado (Remoto)
@@ -776,7 +829,7 @@ Queremos que cada jornada na Cuattro seja uma oportunidade de desenvolvimento e 
 Muito prazer, somos a Cuattro...E por aqui, voamos juntos para conectar pessoas, ideias e oportunidades!
 
 
-===== VAGA 14 de 31 =====
+===== VAGA 15 de 32 =====
 Título: Analista Financeiro Sênior - Revenue Management | RD Station (Remoto)
 Empresa: TOTVS
 Local: Florianópolis, Santa Catarina, Brazil
@@ -823,7 +876,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 15 de 31 =====
+===== VAGA 16 de 32 =====
 Título: Coordenador de operações
 Empresa: Culture Designer
 Local: Joinville, Santa Catarina, Brazil
@@ -901,7 +954,7 @@ Employment type: Full-time
 Industries: Wholesale Import and Export
 
 
-===== VAGA 16 de 31 =====
+===== VAGA 17 de 32 =====
 Título: Analista Administrativo de Vendas
 Empresa: abler Vagas
 Local: Joinville, Santa Catarina, Brazil
@@ -948,7 +1001,7 @@ Employment type: Full-time
 Industries: Technology, Information and Internet
 
 
-===== VAGA 17 de 31 =====
+===== VAGA 18 de 32 =====
 Título: Coordenador Administrativo Comercial
 Empresa: MERKEL RECURSOS HUMANOS
 Local: Joinville
@@ -971,7 +1024,7 @@ Vivência em gestão administrativa multissetorial e liderança.
 Excel avançado e ERP.
 
 
-===== VAGA 18 de 31 =====
+===== VAGA 19 de 32 =====
 Título: COORDENADOR DE OPERAÇÕES*
 Empresa: Ânima Educação
 Local: Joinville, Santa Catarina, Brazil
@@ -1061,7 +1114,7 @@ Employment type: Full-time
 Industries: Education Administration Programs
 
 
-===== VAGA 19 de 31 =====
+===== VAGA 20 de 32 =====
 Título: Coordenador administrativo de vendas
 Empresa: MERKEL RH
 Local: Joinville, Santa Catarina, Brazil
@@ -1095,7 +1148,7 @@ Employment type: Full-time
 Industries: Human Resources Services
 
 
-===== VAGA 20 de 31 =====
+===== VAGA 21 de 32 =====
 Título: Coordenador(a) Administrativo(a) de Vendas
 Empresa: Grupo Krona
 Local: Joinville, Santa Catarina, Brazil
@@ -1158,7 +1211,7 @@ Employment type: Full-time
 Industries: Chemical Manufacturing
 
 
-===== VAGA 21 de 31 =====
+===== VAGA 22 de 32 =====
 Título: Analista Administrativo Comercial
 Empresa: Jobbol
 Local: Joinville, Santa Catarina, Brazil
@@ -1197,7 +1250,7 @@ Employment type: Full-time
 Industries: Technology, Information and Internet
 
 
-===== VAGA 22 de 31 =====
+===== VAGA 23 de 32 =====
 Título: Coordenador de operações
 Empresa: Par RH®️
 Local: Joinville, Santa Catarina, Brazil
@@ -1237,7 +1290,7 @@ Employment type: Full-time
 Industries: Business Consulting and Services
 
 
-===== VAGA 23 de 31 =====
+===== VAGA 24 de 32 =====
 Título: Gerente Administrativo Operacional –Clínica médica
 Empresa: HRL Consultoria e Projetos
 Local: Joinville, Santa Catarina, Brazil
@@ -1291,7 +1344,7 @@ Employment type: Full-time
 Industries: Human Resources Services
 
 
-===== VAGA 24 de 31 =====
+===== VAGA 25 de 32 =====
 Título: Analista de Planejamento Comercial - Salesforce
 Empresa: Porto Itapoa
 Local: Joinville, Santa Catarina, Brazil
@@ -1342,7 +1395,7 @@ Employment type: Full-time
 Industries: Data Infrastructure and Analytics
 
 
-===== VAGA 25 de 31 =====
+===== VAGA 26 de 32 =====
 Título: Gerente Financeiro
 Empresa: Jobbol
 Local: Joinville, Santa Catarina, Brazil
@@ -1381,7 +1434,7 @@ Employment type: Full-time
 Industries: Technology, Information and Internet
 
 
-===== VAGA 26 de 31 =====
+===== VAGA 27 de 32 =====
 Título: Analista de Planejamento de Vendas III
 Empresa: Tupy
 Local: Joinville, Santa Catarina, Brazil
@@ -1457,7 +1510,7 @@ Employment type: Full-time
 Industries: Automation Machinery Manufacturing
 
 
-===== VAGA 27 de 31 =====
+===== VAGA 28 de 32 =====
 Título: Sales Operations Analyst - Remote Work
 Empresa: BairesDev
 Local: Brazil (Remoto)
@@ -1519,7 +1572,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 28 de 31 =====
+===== VAGA 29 de 32 =====
 Título: Coordenador Financeiro
 Empresa: Jobbol
 Local: Joinville, Santa Catarina, Brazil
@@ -1559,7 +1612,7 @@ Employment type: Full-time
 Industries: Technology, Information and Internet
 
 
-===== VAGA 29 de 31 =====
+===== VAGA 30 de 32 =====
 Título: Analista de Operações Comerciais
 Empresa: Rottas Vendas
 Local: Joinville, Santa Catarina, Brazil
@@ -1627,7 +1680,7 @@ Employment type: Full-time
 Industries: Civil Engineering
 
 
-===== VAGA 30 de 31 =====
+===== VAGA 31 de 32 =====
 Título: Analista Administrativo de Vendas
 Empresa: Jobbol
 Local: Joinville, Santa Catarina, Brazil
@@ -1666,7 +1719,7 @@ Employment type: Full-time
 Industries: Technology, Information and Internet
 
 
-===== VAGA 31 de 31 =====
+===== VAGA 32 de 32 =====
 Título: Analista de Operações Comerciais
 Empresa: House Rottas Vendas
 Local: Joinville - SC (Presencial)
