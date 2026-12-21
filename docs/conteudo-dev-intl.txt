@@ -1,9 +1,79 @@
 CONTEÚDO DAS VAGAS DE DEV INTERNACIONAL — JobRadar
-Gerado em 21/12/2026 às 01:37 (Brasília). 144 vaga(s) com anúncio capturado, de 148 vagas Dev Internacional no radar. Mais recentes primeiro.
+Gerado em 21/12/2026 às 11:39 (Brasília). 145 vaga(s) com anúncio capturado, de 149 vagas Dev Internacional no radar. Mais recentes primeiro.
 Cada vaga traz o texto do anúncio como a fonte publicou (descrição, requisitos, diferenciais, benefícios).
 
 
-===== VAGA 1 de 144 =====
+===== VAGA 1 de 145 =====
+Título: Node + React Native Engineer
+Empresa: Jobgether
+Local: Brazil (Remoto)
+Fonte: LinkedIn · publicada 2026-12-21 · achada 21/12 11:33
+Link: https://br.linkedin.com/jobs/view/node-%2B-react-native-engineer-at-jobgether-4503642716
+--- Anúncio ---
+This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Node + React Native Engineer based in Brazil.
+
+As a Node + React Native Engineer, you will contribute to building and maintaining complex applications while helping strengthen engineering practices across a growing technology organization. You will work primarily with TypeScript, Node.js, React, and React Native, driving improvements in code quality, testing, and delivery processes. Your role will focus on increasing engineering efficiency, improving release confidence, and ensuring reliable software performance. You will collaborate with engineering and QA teams to implement robust testing strategies and modern CI/CD workflows. You will also leverage AI-powered development tools to streamline workflows and accelerate software delivery. This is an opportunity to make a meaningful technical impact in an innovative environment serving the commercial real estate technology sector.
+
+Accountabilities
+
+Design, develop, and maintain complex full-stack applications, with a strong focus on backend engineering using Node.js and TypeScript.
+Build and improve application features using React and React Native, ensuring high performance, scalability, and maintainability.
+Drive engineering initiatives focused on improving development efficiency, code quality, and overall software reliability.
+Design, implement, and maintain automated testing solutions using frameworks such as Cypress or Playwright.
+Establish and strengthen testing practices across unit, integration, end-to-end, and regression testing.
+Manage and optimize CI/CD pipelines using tools such as GitHub Actions to improve deployment processes and release confidence.
+Leverage AI-powered coding tools, including Claude Code and Codex, to develop complex workflows and enhance engineering productivity.
+Collaborate with engineering and QA teams to integrate quality assurance throughout the software development lifecycle.
+Implement observability practices and monitoring solutions to identify performance issues and maintain service reliability.
+Contribute to continuous improvements in engineering standards, development workflows, and technical processes.
+
+Requirements
+
+At least 5 years of professional experience in full-stack software engineering, preferably with a strong backend focus.
+Strong experience building and maintaining complex applications using TypeScript, Node.js, and React.
+Practical experience with React Native and mobile application development.
+Hands-on experience with automated testing frameworks such as Cypress or Playwright.
+Proficiency with AI-assisted development tools, particularly Claude Code and Codex, including their use in building complex development workflows.
+Deep understanding of CI/CD principles and experience managing automated pipelines using GitHub Actions or similar tools.
+Strong knowledge of software testing methodologies, including unit, integration, end-to-end, and regression testing.
+Familiarity with observability platforms such as Datadog, including application instrumentation, monitoring, and service-level objectives (SLOs), is an advantage.
+Experience collaborating with QA teams to embed quality practices throughout the development process is desirable.
+Strong analytical thinking, problem-solving abilities, and attention to code quality.
+Ability to work independently, collaborate effectively with distributed teams, and continuously adapt to evolving technologies.
+
+Benefits
+
+Competitive compensation: Monthly salary of up to USD 6,000, with compensation aligned with U.S.-based market standards.
+Welcome package: USD 1,000 welcome allowance to help you get started with the right equipment.
+Flexible payment options: Receive payments through cryptocurrency, international bank transfer, Wise, PayPal, or Payoneer.
+Paid time off: Enjoy paid leave to support work-life balance.
+Health insurance: Healthcare coverage to support your well-being.
+Mental health support: Access to psychotherapy sessions.
+Professional development: Unlimited access to learning resources through Udemy, Education IT, and O'Reilly.
+English development: English conversation club and professional workshops.
+AI learning opportunities: Access to an AI Tools and Learning Program to stay up to date with emerging technologies.
+Internet allowance: Support for your internet service.
+Flexible workspace: Access to co-working spaces.
+International team experience: Opportunity to travel to the company's headquarters in Buenos Aires.
+
+How Jobgether Works
+
+We use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.
+
+We appreciate your interest and wish you the best!
+
+Why Apply Through Jobgether?
+
+Data Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.
+
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.
+
+Seniority level: Not Applicable
+Employment type: Full-time
+Industries: Internet Marketplace Platforms
+
+
+===== VAGA 2 de 145 =====
 Título: Backend Engineer
 Empresa: Virtustant
 Local: Brazil (Remoto)
@@ -88,7 +158,7 @@ Employment type: Full-time
 Industries: Staffing and Recruiting
 
 
-===== VAGA 2 de 144 =====
+===== VAGA 3 de 145 =====
 Título: Node + React Native Engineer
 Empresa: BEON.tech
 Local: Brazil (Remoto)
@@ -136,7 +206,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 3 de 144 =====
+===== VAGA 4 de 145 =====
 Título: Frontend Developer - Remote Work
 Empresa: INDI Staffing Services
 Local: São Paulo, Brazil (Remoto)
@@ -198,7 +268,7 @@ Employment type: Full-time
 Industries: Staffing and Recruiting
 
 
-===== VAGA 4 de 144 =====
+===== VAGA 5 de 145 =====
 Título: Software Engineer (Node.js) Career Opportunities at Dev.Pro - 01
 Empresa: Dev.Pro
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -262,7 +332,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 5 de 144 =====
+===== VAGA 6 de 145 =====
 Título: Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK
 Empresa: GitLab
 Local: HQ: Remote Ireland; Remote, France; Remote, Germany; Remote, Italy; Remote, Spain; Remote, United Kingdom (Remoto)
@@ -329,7 +399,7 @@ Privacy Policy: Please review our Recruitment Privacy Policy. Your privacy is im
 GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also GitLab’s EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know during the recruiting process.
 
 
-===== VAGA 6 de 144 =====
+===== VAGA 7 de 145 =====
 Título: Backend NestJs Developer - AI-Assisted (LATAM)
 Empresa: Productiv Team
 Local: Brazil (Remoto)
@@ -385,7 +455,7 @@ Employment type: Full-time
 Industries: Wireless Services, Telecommunications, and Communications Equipment Manufacturing
 
 
-===== VAGA 7 de 144 =====
+===== VAGA 8 de 145 =====
 Título: React Front-End Developer
 Empresa: EY
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -440,7 +510,7 @@ Employment type: Full-time
 Industries: Professional Services
 
 
-===== VAGA 8 de 144 =====
+===== VAGA 9 de 145 =====
 Título: P2P Node.js Engineer - Holepunch (100% Remote, Worldwide)
 Empresa: Tether.io
 Local: Brazil (Remoto)
@@ -512,7 +582,7 @@ Employment type: Full-time
 Industries: Engineering Services
 
 
-===== VAGA 9 de 144 =====
+===== VAGA 10 de 145 =====
 Título: Backend Software Engineer
 Empresa: Tractian
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -572,7 +642,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 10 de 144 =====
+===== VAGA 11 de 145 =====
 Título: React + TypeScript Developer - Remote Work | REF#312013
 Empresa: BairesDev
 Local: Greater Recife (Remoto)
@@ -632,7 +702,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 11 de 144 =====
+===== VAGA 12 de 145 =====
 Título: TypeScript Engineer, JS Agent
 Empresa: Jobgether
 Local: Brazil (Remoto)
@@ -707,7 +777,7 @@ Employment type: Full-time
 Industries: Internet Marketplace Platforms
 
 
-===== VAGA 12 de 144 =====
+===== VAGA 13 de 145 =====
 Título: Full-Stack Engineer (LATAM Remote) - FR speakers
 Empresa: Pragmatike
 Local: Brazil (Remoto)
@@ -787,7 +857,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 13 de 144 =====
+===== VAGA 14 de 145 =====
 Título: Software Developer (.NETCore and React)
 Empresa: Veriforce
 Local: HQ: Remote, UK (Remoto)
@@ -874,7 +944,7 @@ Additional interview (likely face to face) with the stakeholders you’ll be wor
 We’re keen to ensure our hiring process allows you to be at your best, so if you need us to make any adjustments, please just let us know.
 
 
-===== VAGA 14 de 144 =====
+===== VAGA 15 de 145 =====
 Título: Frontend Developer - React.JS - Talent Pool - PCD
 Empresa: OSF Digital
 Local: Brazil (Remoto)
@@ -972,7 +1042,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 15 de 144 =====
+===== VAGA 16 de 145 =====
 Título: PL Software Engineer – Protocols (Node.js)
 Empresa: ST-One
 Local: Curitiba, Paraná, Brazil (Remoto)
@@ -1046,7 +1116,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 16 de 144 =====
+===== VAGA 17 de 145 =====
 Título: Full Stack Developer - React + Node - Remote Work | REF#311415
 Empresa: BairesDev
 Local: Recife, Pernambuco, Brazil (Remoto)
@@ -1106,7 +1176,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 17 de 144 =====
+===== VAGA 18 de 145 =====
 Título: Frontend Developer (React) - Remote Work | REF#290579
 Empresa: BairesDev
 Local: Minas Gerais, Brazil (Remoto)
@@ -1158,7 +1228,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 18 de 144 =====
+===== VAGA 19 de 145 =====
 Título: Node Developer - Remote Work
 Empresa: INDI Staffing Services
 Local: Brazil (Remoto)
@@ -1240,7 +1310,7 @@ Employment type: Full-time
 Industries: Staffing and Recruiting
 
 
-===== VAGA 19 de 144 =====
+===== VAGA 20 de 145 =====
 Título: Front End Developer PL/SR
 Empresa: Keyrus
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -1357,7 +1427,7 @@ Employment type: Full-time
 Industries: Information Technology & Services
 
 
-===== VAGA 20 de 144 =====
+===== VAGA 21 de 145 =====
 Título: Backend NestJs Developer (LATAM)
 Empresa: Productiv Team
 Local: Brazil (Remoto)
@@ -1413,7 +1483,7 @@ Employment type: Full-time
 Industries: Wireless Services, Telecommunications, and Communications Equipment Manufacturing
 
 
-===== VAGA 21 de 144 =====
+===== VAGA 22 de 145 =====
 Título: TypeScript Developer - Remote Work
 Empresa: INDI Staffing Services
 Local: Rio de Janeiro, Rio de Janeiro, Brazil (Remoto)
@@ -1487,7 +1557,7 @@ Employment type: Full-time
 Industries: Staffing and Recruiting
 
 
-===== VAGA 22 de 144 =====
+===== VAGA 23 de 145 =====
 Título: Software Engineer - (Frontend) - Campinas
 Empresa: Cargill
 Local: Campinas, São Paulo, Brazil (Remoto)
@@ -1532,7 +1602,7 @@ Employment type: Full-time
 Industries: Chemical Manufacturing, Food and Beverage Services, and Food and Beverage Manufacturing
 
 
-===== VAGA 23 de 144 =====
+===== VAGA 24 de 145 =====
 Título: Front-End / Full-Stack Developer - Real-Time 3D
 Empresa: Formify
 Local: Brazil (Remoto)
@@ -1616,7 +1686,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 24 de 144 =====
+===== VAGA 25 de 145 =====
 Título: Backend Engineer, Developer & End-user Experience Platform
 Empresa: Stripe
 Local: HQ: Remote US (Remoto)
@@ -1659,7 +1729,7 @@ Experience with large-scale financial tracking systems
 Good understanding and practical knowledge in cloud-based services (e.g., gRPC, GraphQL, Docker and Kubernetes, cloud services such as AWS, etc.)
 
 
-===== VAGA 25 de 144 =====
+===== VAGA 26 de 145 =====
 Título: Full Stack Product Software Engineer
 Empresa: Dropbox
 Local: HQ: Remote - Poland (Remoto)
@@ -1704,7 +1774,7 @@ Poland Pay Range
 272 000 zł—368 000 zł PLN
 
 
-===== VAGA 26 de 144 =====
+===== VAGA 27 de 145 =====
 Título: Front-end Developer (React / Next.js)
 Empresa: Jobgether
 Local: Brazil (Remoto)
@@ -1781,7 +1851,7 @@ Employment type: Full-time
 Industries: Internet Marketplace Platforms
 
 
-===== VAGA 27 de 144 =====
+===== VAGA 28 de 145 =====
 Título: Frontend Engineer
 Empresa: Ritual
 Local: HQ: Remote (Remoto)
@@ -1836,7 +1906,7 @@ Participate in virtual and in-person events
 Much much more!
 
 
-===== VAGA 28 de 144 =====
+===== VAGA 29 de 145 =====
 Título: Backend Engineer (Node) - Remote Work
 Empresa: BairesDev
 Local: Minas Gerais, Brazil (Remoto)
@@ -1904,7 +1974,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 29 de 144 =====
+===== VAGA 30 de 145 =====
 Título: Next.js Engineer - Remote Work | REF#290607
 Empresa: BairesDev
 Local: Brazil (Remoto)
@@ -1956,7 +2026,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 30 de 144 =====
+===== VAGA 31 de 145 =====
 Título: Frontend Developer (React) - Remote Work
 Empresa: BairesDev
 Local: Minas Gerais, Brazil (Remoto)
@@ -2024,7 +2094,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 31 de 144 =====
+===== VAGA 32 de 145 =====
 Título: Full-Stack Engineer — Agentic Applications & Enterprise Integration
 Empresa: 4DF Connect
 Local: Sumaré, São Paulo, Brazil (Remoto)
@@ -2085,7 +2155,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 32 de 144 =====
+===== VAGA 33 de 145 =====
 Título: Full Stack AI Engineer - Go & TypeScript - Remote - Latin America
 Empresa: FullStack
 Local: Manaus, Amazonas, Brazil (Remoto)
@@ -2160,7 +2230,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting, Computer and Network Security, and Information Services
 
 
-===== VAGA 33 de 144 =====
+===== VAGA 34 de 145 =====
 Título: Node Backend Developer - Remote Work
 Empresa: INDI Staffing Services
 Local: Guarulhos, São Paulo, Brazil (Remoto)
@@ -2242,7 +2312,7 @@ Employment type: Full-time
 Industries: Staffing and Recruiting
 
 
-===== VAGA 34 de 144 =====
+===== VAGA 35 de 145 =====
 Título: Software Engineer | Full Stack | Growth
 Empresa: Loft
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -2302,7 +2372,7 @@ Employment type: Full-time
 Industries: Technology, Information and Internet
 
 
-===== VAGA 35 de 144 =====
+===== VAGA 36 de 145 =====
 Título: Software Engineer | Full Stack | Remote Work
 Empresa: Loft
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -2395,7 +2465,7 @@ Employment type: Full-time
 Industries: Technology, Information and Internet
 
 
-===== VAGA 36 de 144 =====
+===== VAGA 37 de 145 =====
 Título: Full Stack Developer (Next.js & AWS Lambda) - Remote Work | REF#311037
 Empresa: BairesDev
 Local: Manaus, Amazonas, Brazil (Remoto)
@@ -2448,7 +2518,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 37 de 144 =====
+===== VAGA 38 de 145 =====
 Título: Node Developer - Remote Work | REF#310274
 Empresa: BairesDev
 Local: Greater Rio de Janeiro (Remoto)
@@ -2508,7 +2578,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 38 de 144 =====
+===== VAGA 39 de 145 =====
 Título: React Frontend Developer - Remote Work | REF#307243
 Empresa: BairesDev
 Local: Greater Rio de Janeiro (Remoto)
@@ -2563,7 +2633,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 39 de 144 =====
+===== VAGA 40 de 145 =====
 Título: React + TypeScript Developer - Remote Work | REF#309881
 Empresa: BairesDev
 Local: Florianópolis, Santa Catarina, Brazil (Remoto)
@@ -2623,7 +2693,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 40 de 144 =====
+===== VAGA 41 de 145 =====
 Título: Software Engineer II - Frontend - Developer Platform
 Empresa: Kraken
 Local: Brazil (Remoto)
@@ -2697,7 +2767,7 @@ Employment type: Full-time
 Industries: Financial Services
 
 
-===== VAGA 41 de 144 =====
+===== VAGA 42 de 145 =====
 Título: Node Backend Developer - Remote Work | REF#307227
 Empresa: BairesDev
 Local: Greater Rio de Janeiro (Remoto)
@@ -2755,7 +2825,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 42 de 144 =====
+===== VAGA 43 de 145 =====
 Título: Fullstack Node + Nest + React Developer | REF#307685
 Empresa: BairesDev
 Local: Manaus, Amazonas, Brazil (Remoto)
@@ -2813,7 +2883,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 43 de 144 =====
+===== VAGA 44 de 145 =====
 Título: Backend Engineer (Node) - Remote Work | REF#308534
 Empresa: BairesDev
 Local: Greater Rio de Janeiro (Remoto)
@@ -2867,7 +2937,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 44 de 144 =====
+===== VAGA 45 de 145 =====
 Título: Backend Developer (Node.js, Java)
 Empresa: Stefanini LATAM
 Local: Brazil (Remoto)
@@ -2903,7 +2973,7 @@ Employment type: Full-time
 Industries: Financial Services
 
 
-===== VAGA 45 de 144 =====
+===== VAGA 46 de 145 =====
 Título: React/Next.js Developer - Remote Work | REF#308558
 Empresa: BairesDev
 Local: Greater Rio de Janeiro (Remoto)
@@ -2957,7 +3027,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 46 de 144 =====
+===== VAGA 47 de 145 =====
 Título: Software Engineer Backend | IT Offshore Platform US
 Empresa: BTG Pactual
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -3011,7 +3081,7 @@ Employment type: Full-time
 Industries: Financial Services
 
 
-===== VAGA 47 de 144 =====
+===== VAGA 48 de 145 =====
 Título: Front End Developer
 Empresa: Stefanini Manufacturing
 Local: Belo Horizonte, Minas Gerais, Brazil (Remoto)
@@ -3073,7 +3143,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 48 de 144 =====
+===== VAGA 49 de 145 =====
 Título: Frontend Developer — Ecommerce
 Empresa: Raicom
 Local: Brazil (Remoto)
@@ -3172,7 +3242,7 @@ Employment type: Full-time
 Industries: Retail
 
 
-===== VAGA 49 de 144 =====
+===== VAGA 50 de 145 =====
 Título: Full-Stack Engineer
 Empresa: OpenTrain AI
 Local: HQ: United States (Remoto)
@@ -3223,7 +3293,7 @@ About OpenTrain AI
 OpenTrain AI connects experienced professionals with paid, part-time AI training work: shaping and improving the AI systems that companies are building right now.
 
 
-===== VAGA 50 de 144 =====
+===== VAGA 51 de 145 =====
 Título: Node Backend Developer - Remote Work | REF#307228
 Empresa: BairesDev
 Local: Rio de Janeiro, Rio de Janeiro, Brazil (Remoto)
@@ -3281,7 +3351,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 51 de 144 =====
+===== VAGA 52 de 145 =====
 Título: Backend NestJs Developer
 Empresa: Jobgether
 Local: Brazil (Remoto)
@@ -3354,7 +3424,7 @@ Employment type: Full-time
 Industries: Internet Marketplace Platforms
 
 
-===== VAGA 52 de 144 =====
+===== VAGA 53 de 145 =====
 Título: React/Next.js Developer - Remote Work | REF#290620
 Empresa: BairesDev
 Local: Minas Gerais, Brazil (Remoto)
@@ -3408,7 +3478,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 53 de 144 =====
+===== VAGA 54 de 145 =====
 Título: Node.js Developer - remote work | REF#307916
 Empresa: BairesDev
 Local: Recife, Pernambuco, Brazil (Remoto)
@@ -3458,7 +3528,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 54 de 144 =====
+===== VAGA 55 de 145 =====
 Título: React Frontend Developer - Remote Work | REF#307242
 Empresa: BairesDev
 Local: Greater Natal (Remoto)
@@ -3513,7 +3583,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 55 de 144 =====
+===== VAGA 56 de 145 =====
 Título: Node.js Software Engineer - Remote Work | REF#308197
 Empresa: BairesDev
 Local: Greater Rio de Janeiro (Remoto)
@@ -3565,7 +3635,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 56 de 144 =====
+===== VAGA 57 de 145 =====
 Título: Frontend Engineer (React/Next.js) - Remote Work | REF#309032
 Empresa: BairesDev
 Local: Greater Rio de Janeiro (Remoto)
@@ -3627,7 +3697,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 57 de 144 =====
+===== VAGA 58 de 145 =====
 Título: Fullstack Engineer - Payward Services - Custody
 Empresa: Kraken
 Local: Brazil (Remoto)
@@ -3710,7 +3780,7 @@ Employment type: Full-time
 Industries: Financial Services
 
 
-===== VAGA 58 de 144 =====
+===== VAGA 59 de 145 =====
 Título: Full-Stack Engineer
 Empresa: Darkroom
 Local: Brazil (Remoto)
@@ -3786,7 +3856,7 @@ Employment type: Full-time
 Industries: Advertising Services
 
 
-===== VAGA 59 de 144 =====
+===== VAGA 60 de 145 =====
 Título: Engineering | Frontend Engineer
 Empresa: Alice
 Local: Brazil (Remoto)
@@ -3857,7 +3927,7 @@ Employment type: Full-time
 Industries: Hospitals and Health Care
 
 
-===== VAGA 60 de 144 =====
+===== VAGA 61 de 145 =====
 Título: Full-Stack JavaScript Developer (AI-Native)
 Empresa: UltaHost
 Local: Brazil (Remoto)
@@ -3920,7 +3990,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting, IT System Operations and Maintenance, and Software Development
 
 
-===== VAGA 61 de 144 =====
+===== VAGA 62 de 145 =====
 Título: Mid Level Backend Developer | Node.js
 Empresa: Getnet
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -4012,7 +4082,7 @@ Employment type: Full-time
 Industries: Financial Services
 
 
-===== VAGA 62 de 144 =====
+===== VAGA 63 de 145 =====
 Título: Fullstack Software Engineer (Node.js + React)
 Empresa: Mindera
 Local: Brazil (Remoto)
@@ -4071,7 +4141,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 63 de 144 =====
+===== VAGA 64 de 145 =====
 Título: Frontend Developer
 Empresa: HiredBuddy
 Local: Rio de Janeiro, Brazil (Remoto)
@@ -4155,7 +4225,7 @@ Employment type: Full-time
 Industries: Artificial Intelligence, Software Development, and IT System Custom Software Development
 
 
-===== VAGA 64 de 144 =====
+===== VAGA 65 de 145 =====
 Título: SOFTWARE DEVELOPER ANALYST III (React) - FRAUD
 Empresa: Inter
 Local: Belo Horizonte, Minas Gerais, Brazil (Remoto)
@@ -4234,7 +4304,7 @@ Employment type: Full-time
 Industries: Financial Services
 
 
-===== VAGA 65 de 144 =====
+===== VAGA 66 de 145 =====
 Título: Frontend Software Engineer - Ag & Trading
 Empresa: Cargill
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -4272,7 +4342,7 @@ Employment type: Full-time
 Industries: Chemical Manufacturing, Food and Beverage Services, and Food and Beverage Manufacturing
 
 
-===== VAGA 66 de 144 =====
+===== VAGA 67 de 145 =====
 Título: Node.js Software Engineer - Remote Work | REF#305670
 Empresa: BairesDev
 Local: Greater Rio de Janeiro (Remoto)
@@ -4326,7 +4396,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 67 de 144 =====
+===== VAGA 68 de 145 =====
 Título: PL Software Engineer (Node.js)
 Empresa: ST-One
 Local: Brazil (Remoto)
@@ -4399,7 +4469,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 68 de 144 =====
+===== VAGA 69 de 145 =====
 Título: Software Engineer III (Frontend)
 Empresa: frete.com
 Local: Brazil (Remoto)
@@ -4507,7 +4577,7 @@ Employment type: Full-time
 Industries: Internet Marketplace Platforms
 
 
-===== VAGA 69 de 144 =====
+===== VAGA 70 de 145 =====
 Título: Software Engineer, Backend - Product Engineering (Brazil)
 Empresa: DoorDash
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -4569,7 +4639,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 70 de 144 =====
+===== VAGA 71 de 145 =====
 Título: Full-Stack E-commerce Developer with Sage X3 Experience
 Empresa: Toptal
 Local: Não informado (Remoto)
@@ -4613,7 +4683,7 @@ Nice to have:
 Manufacturing industry experience.
 
 
-===== VAGA 71 de 144 =====
+===== VAGA 72 de 145 =====
 Título: PL/SR Front-end Developer (React)
 Empresa: Jobgether
 Local: Brazil (Remoto)
@@ -4698,7 +4768,7 @@ Employment type: Full-time
 Industries: Internet Marketplace Platforms
 
 
-===== VAGA 72 de 144 =====
+===== VAGA 73 de 145 =====
 Título: Full Stack Developer
 Empresa: Typeform
 Local: HQ: Ireland (Remote) (Remoto)
@@ -4762,7 +4832,7 @@ Degree in Computer Science or a related technical field
 We are proud to be an equal-opportunity employer. We celebrate diversity and stand firmly against discrimination and harassment of any kind—whether based on race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or expression, or veteran status. Everyone is welcome here.
 
 
-===== VAGA 73 de 144 =====
+===== VAGA 74 de 145 =====
 Título: Backend Engineer
 Empresa: Spheric
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -4800,7 +4870,7 @@ Employment type: Full-time
 Industries: Construction
 
 
-===== VAGA 74 de 144 =====
+===== VAGA 75 de 145 =====
 Título: Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America
 Empresa: FullStack
 Local: Manaus, Amazonas, Brazil (Remoto)
@@ -4913,7 +4983,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting, Computer and Network Security, and Information Services
 
 
-===== VAGA 75 de 144 =====
+===== VAGA 76 de 145 =====
 Título: Backend Engineer (Node) - Remote Work | REF#304727
 Empresa: BairesDev
 Local: Greater Rio de Janeiro (Remoto)
@@ -4969,7 +5039,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 76 de 144 =====
+===== VAGA 77 de 145 =====
 Título: AI Backend Engineer
 Empresa: Avatar Natural Foods
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -5139,7 +5209,7 @@ Employment type: Full-time
 Industries: Food and Beverage Manufacturing
 
 
-===== VAGA 77 de 144 =====
+===== VAGA 78 de 145 =====
 Título: Mid-level Full Stack Engineer ID92628
 Empresa: AgileEngine
 Local: Salvador, Bahia, Brazil (Remoto)
@@ -5189,7 +5259,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 78 de 144 =====
+===== VAGA 79 de 145 =====
 Título: SaaS Full-Stack Developer (100 % remote) (m/f/d)
 Empresa: EWOR
 Local: Odense Banegård (Odense Letbane) Odense C, Europe, 5000 Denmark (Remoto)
@@ -5217,7 +5287,7 @@ You have excellent verbal and written communication skills in English.
 Join us to build cutting-edge technology and category-defining initiatives from the ground up!
 
 
-===== VAGA 79 de 144 =====
+===== VAGA 80 de 145 =====
 Título: Forward Deployed AI Engineer (TypeScript) - Remote - Latin America
 Empresa: FullStack
 Local: Manaus, Amazonas, Brazil (Remoto)
@@ -5331,7 +5401,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting, Computer and Network Security, and Information Services
 
 
-===== VAGA 80 de 144 =====
+===== VAGA 81 de 145 =====
 Título: Frontend Developer (React)
 Empresa: Jobgether
 Local: Brazil (Remoto)
@@ -5390,7 +5460,7 @@ Employment type: Full-time
 Industries: Internet Marketplace Platforms
 
 
-===== VAGA 81 de 144 =====
+===== VAGA 82 de 145 =====
 Título: Full Stack Developer
 Empresa: Flatiron Software
 Local: Brazil (Remoto)
@@ -5445,7 +5515,7 @@ Employment type: Full-time
 Industries: Software Development, IT Services and IT Consulting, and Technology, Information and Media
 
 
-===== VAGA 82 de 144 =====
+===== VAGA 83 de 145 =====
 Título: JavaScript Frontend Developer (Remote)
 Empresa: Hire Feed
 Local: Brazil (Remoto)
@@ -5498,7 +5568,7 @@ Employment type: Full-time
 Industries: Software Development, Technology, Information and Media, and Information Services
 
 
-===== VAGA 83 de 144 =====
+===== VAGA 84 de 145 =====
 Título: Backend Engineer - Wallets (100% Remote)
 Empresa: Tether.io
 Local: Brazil (Remoto)
@@ -5565,7 +5635,7 @@ Employment type: Full-time
 Industries: Financial Services
 
 
-===== VAGA 84 de 144 =====
+===== VAGA 85 de 145 =====
 Título: Full Stack Developer (React + Node) - Remote Work
 Empresa: BairesDev
 Local: Recife, Pernambuco, Brazil (Remoto)
@@ -5645,7 +5715,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 85 de 144 =====
+===== VAGA 86 de 145 =====
 Título: Fullstack Node + Nest + React Engineer | REF#303118
 Empresa: BairesDev
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -5703,7 +5773,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 86 de 144 =====
+===== VAGA 87 de 145 =====
 Título: Backend Engineer (Node) - Remote Work | REF#289465
 Empresa: BairesDev
 Local: Brazil (Remoto)
@@ -5757,7 +5827,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 87 de 144 =====
+===== VAGA 88 de 145 =====
 Título: Node.js Software Engineer - Remote Work
 Empresa: BairesDev
 Local: Rio de Janeiro, Rio de Janeiro, Brazil (Remoto)
@@ -5825,7 +5895,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 88 de 144 =====
+===== VAGA 89 de 145 =====
 Título: Software Engineer | Back-End | Remote Work
 Empresa: Loft
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -5919,7 +5989,7 @@ Employment type: Other
 Industries: Technology, Information and Internet
 
 
-===== VAGA 89 de 144 =====
+===== VAGA 90 de 145 =====
 Título: Full stack developer
 Empresa: Gula.menu
 Local: Belo Horizonte, Minas Gerais, Brazil (Remoto)
@@ -5962,7 +6032,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 90 de 144 =====
+===== VAGA 91 de 145 =====
 Título: JavaScript Developer (CRM Platform)
 Empresa: Sigma Software
 Local: Greater São Paulo Area (Remoto)
@@ -6024,7 +6094,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 91 de 144 =====
+===== VAGA 92 de 145 =====
 Título: React Developer - Remote Work
 Empresa: INDI Staffing Services
 Local: São Paulo, Brazil (Remoto)
@@ -6088,7 +6158,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 92 de 144 =====
+===== VAGA 93 de 145 =====
 Título: Fullstack JavaScript Developer - Latin America - Remote
 Empresa: Azumo
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -6159,7 +6229,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 93 de 144 =====
+===== VAGA 94 de 145 =====
 Título: Frontend Developer
 Empresa: Bees Brasil
 Local: Campinas, São Paulo, Brazil (Remoto)
@@ -6277,7 +6347,7 @@ Employment type: Full-time
 Industries: Technology, Information and Media
 
 
-===== VAGA 94 de 144 =====
+===== VAGA 95 de 145 =====
 Título: JavaScript Developer
 Empresa: Sigma Software
 Local: Greater São Paulo Area (Remoto)
@@ -6361,7 +6431,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 95 de 144 =====
+===== VAGA 96 de 145 =====
 Título: Backend Engineer (Node) - Remote Work | REF#302640
 Empresa: BairesDev
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -6415,7 +6485,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 96 de 144 =====
+===== VAGA 97 de 145 =====
 Título: Middle Full Stack Engineer ID86300
 Empresa: AgileEngine
 Local: Florianópolis, Santa Catarina, Brazil (Remoto)
@@ -6468,7 +6538,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 97 de 144 =====
+===== VAGA 98 de 145 =====
 Título: Full Stack Engineer
 Empresa: NexaLogix
 Local: São Paulo, Brazil (Remoto)
@@ -6502,7 +6572,7 @@ Employment type: Contract
 Industries: Staffing and Recruiting
 
 
-===== VAGA 98 de 144 =====
+===== VAGA 99 de 145 =====
 Título: Front-End Developer - Remote Work | REF#170687
 Empresa: BairesDev
 Local: Natal, Rio Grande do Norte, Brazil (Remoto)
@@ -6551,7 +6621,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 99 de 144 =====
+===== VAGA 100 de 145 =====
 Título: Backend Developer (LatAm based)
 Empresa: Nabu Casa
 Local: Greater São Paulo Area (Remoto)
@@ -6654,7 +6724,7 @@ Employment type: Full-time
 Industries: Technology, Information and Internet
 
 
-===== VAGA 100 de 144 =====
+===== VAGA 101 de 145 =====
 Título: Intermediate Frontend Developer
 Empresa: BEES
 Local: Campinas, São Paulo, Brazil (Remoto)
@@ -6727,7 +6797,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 101 de 144 =====
+===== VAGA 102 de 145 =====
 Título: JavaScript Developer
 Empresa: Hired
 Local: Brazil (Remoto)
@@ -6803,7 +6873,7 @@ Employment type: Full-time
 Industries: Marketing Services, Staffing and Recruiting, and Technology, Information and Media
 
 
-===== VAGA 102 de 144 =====
+===== VAGA 103 de 145 =====
 Título: Front-End Application Developer
 Empresa: Tata Consultancy Services
 Local: São Paulo, Brazil (Remoto)
@@ -6870,7 +6940,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 103 de 144 =====
+===== VAGA 104 de 145 =====
 Título: Full Stack JavaScript/TypeScript Engineer
 Empresa: Jobgether
 Local: Brazil (Remoto)
@@ -6945,7 +7015,7 @@ Employment type: Full-time
 Industries: Internet Marketplace Platforms
 
 
-===== VAGA 104 de 144 =====
+===== VAGA 105 de 145 =====
 Título: Frontend Engineer (React/Next.js) - Remote Work
 Empresa: BairesDev
 Local: Rio de Janeiro, Brazil (Remoto)
@@ -7025,7 +7095,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 105 de 144 =====
+===== VAGA 106 de 145 =====
 Título: Full Stack Software Engineer (React + Typescript)
 Empresa: Velozient
 Local: Brazil (Remoto)
@@ -7095,7 +7165,7 @@ Employment type: Contract
 Industries: Software Development, IT Services and IT Consulting, and IT System Custom Software Development
 
 
-===== VAGA 106 de 144 =====
+===== VAGA 107 de 145 =====
 Título: AI Product Engineer, Finance Systems (Full Stack, Next.js + Supabase)
 Empresa: Koin Limited
 Local: Brazil (Remoto)
@@ -7215,7 +7285,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 107 de 144 =====
+===== VAGA 108 de 145 =====
 Título: Frontend Engineer & UI Designer (Developer Tooling)
 Empresa: SearchApi
 Local: Brazil (Remoto)
@@ -7334,7 +7404,7 @@ Employment type: Full-time
 Industries: IT System Data Services
 
 
-===== VAGA 108 de 144 =====
+===== VAGA 109 de 145 =====
 Título: Full-Stack Engineer (Remote)
 Empresa: Tempo (YC S23)
 Local: Brazil (Remoto)
@@ -7380,7 +7450,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 109 de 144 =====
+===== VAGA 110 de 145 =====
 Título: Fullstack Engineer II
 Empresa: Skeelo
 Local: Brazil (Remoto)
@@ -7455,7 +7525,7 @@ Employment type: Full-time
 Industries: Entertainment Providers
 
 
-===== VAGA 110 de 144 =====
+===== VAGA 111 de 145 =====
 Título: Fullstack Engineer, NodeJS & ReactJS | LATAM
 Empresa: Deel
 Local: Brazil (Remoto)
@@ -7583,7 +7653,7 @@ Employment type: Full-time
 Industries: Human Resources Services
 
 
-===== VAGA 111 de 144 =====
+===== VAGA 112 de 145 =====
 Título: Front-End Developer - Remote Work | REF#5830
 Empresa: BairesDev
 Local: Greater Rio de Janeiro (Remoto)
@@ -7632,7 +7702,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 112 de 144 =====
+===== VAGA 113 de 145 =====
 Título: Backend Engineer (Node.js + JavaScript) - Remote Work | REF#299136
 Empresa: BairesDev
 Local: Brazil (Remoto)
@@ -7697,7 +7767,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 113 de 144 =====
+===== VAGA 114 de 145 =====
 Título: Front-end Engineer
 Empresa: SYDLE
 Local: Belo Horizonte, Minas Gerais, Brazil (Remoto)
@@ -7782,7 +7852,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 114 de 144 =====
+===== VAGA 115 de 145 =====
 Título: [Talent Pool] Software Engineer (Frontend)
 Empresa: Azion
 Local: Greater Porto Alegre (Remoto)
@@ -7861,7 +7931,7 @@ Employment type: Full-time
 Industries: Technology, Information and Internet
 
 
-===== VAGA 115 de 144 =====
+===== VAGA 116 de 145 =====
 Título: Front-End Engineer (AI Project) - Remote Work | REF#283492
 Empresa: BairesDev
 Local: Salvador, Bahia, Brazil (Remoto)
@@ -7913,7 +7983,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 116 de 144 =====
+===== VAGA 117 de 145 =====
 Título: Front-End Engineer (AI Project) - Remote Work | REF#283493
 Empresa: BairesDev
 Local: Recife, Pernambuco, Brazil (Remoto)
@@ -7965,7 +8035,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 117 de 144 =====
+===== VAGA 118 de 145 =====
 Título: Frontend Engineer (GIS & Data Visualization)
 Empresa: Applaudo
 Local: Rio de Janeiro, Brazil (Remoto)
@@ -8031,7 +8101,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 118 de 144 =====
+===== VAGA 119 de 145 =====
 Título: Front-end Developer
 Empresa: SYDLE
 Local: Belo Horizonte, Minas Gerais, Brazil (Remoto)
@@ -8116,7 +8186,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 119 de 144 =====
+===== VAGA 120 de 145 =====
 Título: Mid-Level Full Stack Software Engineer – Cloud Applications
 Empresa: Jitterbit
 Local: Greater Rio de Janeiro (Remoto)
@@ -8189,7 +8259,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 120 de 144 =====
+===== VAGA 121 de 145 =====
 Título: TypeScript Developer - Remote Work | REF#282262
 Empresa: BairesDev
 Local: Natal, Rio Grande do Norte, Brazil (Remoto)
@@ -8245,7 +8315,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 121 de 144 =====
+===== VAGA 122 de 145 =====
 Título: [Fully Remote] Full-Stack Software Engineer (Typescript, React, Next.js, Tailwind, Postgresql)
 Empresa: Reverie
 Local: São Paulo, Brazil (Remoto)
@@ -8297,7 +8367,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 122 de 144 =====
+===== VAGA 123 de 145 =====
 Título: Front End Web Developer
 Empresa: Fluke Corporation
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -8401,7 +8471,7 @@ Employment type: Full-time
 Industries: Appliances, Electrical, and Electronics Manufacturing
 
 
-===== VAGA 123 de 144 =====
+===== VAGA 124 de 145 =====
 Título: Full Stack Engineer
 Empresa: Tata Consultancy Services
 Local: Brazil (Remoto)
@@ -8480,7 +8550,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 124 de 144 =====
+===== VAGA 125 de 145 =====
 Título: P2P Node.js Engineer (100% Remote, Worldwide)
 Empresa: Holepunch
 Local: Brazil (Remoto)
@@ -8528,7 +8598,7 @@ Employment type: Full-time
 Industries: Technology, Information and Internet
 
 
-===== VAGA 125 de 144 =====
+===== VAGA 126 de 145 =====
 Título: Frontend Software Engineer
 Empresa: TRACTIAN
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -8584,7 +8654,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 126 de 144 =====
+===== VAGA 127 de 145 =====
 Título: React Engineer - Remote, Latin America
 Empresa: Bluelight
 Local: Porto Alegre, Rio Grande do Sul, Brazil (Remoto)
@@ -8629,7 +8699,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 127 de 144 =====
+===== VAGA 128 de 145 =====
 Título: React + TypeScript Developer - Remote Work
 Empresa: BairesDev
 Local: Florianópolis, Santa Catarina, Brazil (Remoto)
@@ -8709,7 +8779,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 128 de 144 =====
+===== VAGA 129 de 145 =====
 Título: Backend Engineer (Node) - Remote Work | REF#300879
 Empresa: BairesDev
 Local: Minas Gerais, Brazil (Remoto)
@@ -8765,7 +8835,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 129 de 144 =====
+===== VAGA 130 de 145 =====
 Título: Back-end Software Engineer (Node.js 20+)
 Empresa: Velozient
 Local: Brazil (Remoto)
@@ -8832,7 +8902,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 130 de 144 =====
+===== VAGA 131 de 145 =====
 Título: TypeScript Developer - Remote
 Empresa: INDI Staffing Services
 Local: Rio de Janeiro, Rio de Janeiro, Brazil (Remoto)
@@ -8906,7 +8976,7 @@ Employment type: Full-time
 Industries: Staffing and Recruiting
 
 
-===== VAGA 131 de 144 =====
+===== VAGA 132 de 145 =====
 Título: TypeScript Developer - Remote Work | REF#281581
 Empresa: BairesDev
 Local: Santo André, São Paulo, Brazil (Remoto)
@@ -8962,7 +9032,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 132 de 144 =====
+===== VAGA 133 de 145 =====
 Título: IT Developer III (Fullstack - Node.js/Angular)
 Empresa: Santander Brasil
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -9062,7 +9132,7 @@ Employment type: Full-time
 Industries: Financial Services
 
 
-===== VAGA 133 de 144 =====
+===== VAGA 134 de 145 =====
 Título: Full Stack Developer
 Empresa: Tata Consultancy Services
 Local: São Paulo, Brazil (Remoto)
@@ -9133,7 +9203,7 @@ Employment type: Full-time
 Industries: Technology, Information and Media
 
 
-===== VAGA 134 de 144 =====
+===== VAGA 135 de 145 =====
 Título: TypeScript Developer - Remote Work | REF#282265
 Empresa: BairesDev
 Local: Duque de Caxias, Bahia, Brazil (Remoto)
@@ -9189,7 +9259,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 135 de 144 =====
+===== VAGA 136 de 145 =====
 Título: Front-End Developer - Remote Work | REF#284091
 Empresa: BairesDev
 Local: Duque de Caxias, Bahia, Brazil (Remoto)
@@ -9238,7 +9308,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 136 de 144 =====
+===== VAGA 137 de 145 =====
 Título: Full Stack Developer
 Empresa: Pantheon Inc
 Local: Curitiba, Paraná, Brazil (Remoto)
@@ -9300,7 +9370,7 @@ Employment type: Full-time
 Industries: Computer and Network Security
 
 
-===== VAGA 137 de 144 =====
+===== VAGA 138 de 145 =====
 Título: Fullstack Developer
 Empresa: PrimeIT
 Local: Brazil (Remoto)
@@ -9340,7 +9410,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 138 de 144 =====
+===== VAGA 139 de 145 =====
 Título: React Software Engineer
 Empresa: Thunes
 Local: São Paulo, São Paulo, Brazil (Remoto)
@@ -9406,7 +9476,7 @@ Employment type: Full-time
 Industries: Financial Services
 
 
-===== VAGA 139 de 144 =====
+===== VAGA 140 de 145 =====
 Título: Middle Frontend Developer
 Empresa: Sigma Software
 Local: Brasília, Federal District, Brazil (Remoto)
@@ -9470,7 +9540,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 140 de 144 =====
+===== VAGA 141 de 145 =====
 Título: Frontend Engineer
 Empresa: Liferay
 Local: Recife, Pernambuco, Brazil (Remoto)
@@ -9577,7 +9647,7 @@ Employment type: Full-time
 Industries: Software Development
 
 
-===== VAGA 141 de 144 =====
+===== VAGA 142 de 145 =====
 Título: Software Engineer - Frontend - Payments
 Empresa: Kraken
 Local: Brazil (Remoto)
@@ -9653,7 +9723,7 @@ Employment type: Full-time
 Industries: Financial Services
 
 
-===== VAGA 142 de 144 =====
+===== VAGA 143 de 145 =====
 Título: Software Engineer II - Front End
 Empresa: Arco Educação
 Local: Brazil (Remoto)
@@ -9745,7 +9815,7 @@ Employment type: Full-time
 Industries: Primary and Secondary Education
 
 
-===== VAGA 143 de 144 =====
+===== VAGA 144 de 145 =====
 Título: Full Stack Web Developer
 Empresa: RevStar
 Local: Brasília, Federal District, Brazil (Remoto)
@@ -9830,7 +9900,7 @@ Employment type: Full-time
 Industries: IT Services and IT Consulting
 
 
-===== VAGA 144 de 144 =====
+===== VAGA 145 de 145 =====
 Título: FULL TIME: Software Engineer Position - React and Rest
 Empresa: Yooli
 Local: Australia (Remoto)
